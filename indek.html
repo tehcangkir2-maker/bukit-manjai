@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiket Masuk Wisata Bukit Manjai</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <h1>🏔️ Bukit Manjai</h1>
+                <p>Wisata Alam yang Menakjubkan</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Info Wisata -->
+            <section class="info-section">
+                <div class="info-card">
+                    <h2>Tiket Masuk</h2>
+                    <div class="price-card">
+                        <div class="price">
+                            <span class="amount">Rp 10.000</span>
+                            <span class="desc">per orang</span>
+                        </div>
+                        <ul class="features">
+                            <li>✅ Tiket Masuk Reguler</li>
+                            <li>✅ Parkir Gratis</li>
+                            <li>✅ Berlaku 1 Hari</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Form Pembayaran -->
+            <section class="payment-section">
+                <div class="payment-card">
+                    <h3>Pilih Jumlah Tiket</h3>
+                    <div class="ticket-counter">
+                        <button class="counter-btn" onclick="updateTickets(-1)">-</button>
+                        <span class="counter" id="ticketCount">1</span>
+                        <button class="counter-btn" onclick="updateTickets(1)">+</button>
+                    </div>
+                    <div class="total-price">
+                        <span>Total: </span>
+                        <span class="total-amount" id="totalAmount">Rp 10.000</span>
+                    </div>
+
+                    <button class="pay-button" onclick="initiatePayment()">
+                        
+                        Bayar
+                    </button>
+
+                    <div class="payment-info">
+                        <p>💳 Scan QR Code DANA Business:</p>
+                        <div class="qr-placeholder">
+                            <img src="qr-dana.png" alt="QR DANA" class="qr-code">
+                            <p>0859-7118-8876 (Bukit Manjai)</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Wisata Bukit Manjai. Semua hak dilindungi.</p>
+            <p>📞 WhatsApp: 0859-7118-8876 | 📍 Jl. Ir.PM.Noor Mandiangin Timur</p>
+        </footer>
+    </div>
+
+    <!-- DANA SDK (untuk produksi gunakan versi resmi) -->
+    <script src="https://api.dana.id/dana-sdk/v1/dana-checkout.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
